@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Vintage Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+ <div class="topbar">
+LOWEST CLEARANCE PRICES OF THE SEASON | SHOP UP TO 75% OFF ORIGINAL PRICES
+</div>
+
+<div class="header-tools">
+
+<div class="icons">
+☰ 📍
+</div>
+
+<div class="logo">
+MensWear
+</div>
+
+<div class="icons">
+🏷️ 🛒
+</div>
+
+</div>
+
+<div class="search-bar">
+<input placeholder="What are you looking for?" style="border:none;flex:1;">
+🔍
+</div>
+
+</header>
+
+
+<div class="container">
+
+<h2>Danh mục sản phẩm</h2>
+
+<div class="products">
+
+  <a class="card" href="category.html?type=ao">
+    <img src="assets/ao.jpg">
+    <h3>Áo</h3>
+  </a>
+
+  <a class="card" href="category.html?type=quan">
+    <img src="assets/quan.jpg">
+    <h3>Quần</h3>
+  </a>
+
+  <a class="card" href="category.html?type=giay">
+    <img src="assets/giay.jpg">
+    <h3>Giày</h3>
+  </a>
+
+  <a class="card" href="category.html?type=tui">
+    <img src="assets/tui.jpg">
+    <h3>Túi</h3>
+  </a>
+
+  <a class="card" href="category.html?type=mu">
+    <img src="assets/mu.jpg">
+    <h3>Mũ</h3>
+  </a>
+
+</div>
+</div>
+
+<section class="hero">
+
+<div class="hero-left">
+Lowest Clearance<br>
+Prices Of The<br>
+Season
+</div>
+
+<div class="hero-right">
+
+<h3>DON'T MISS OUT!</h3>
+
+<div>
+UP TO <span>75%</span> OFF
+</div>
+
+<button>SHOP ALL</button>
+
+</div>
+
+</section>
+
+<button id="cartBtn" onclick="toggleCart()">🛒</button>
+<div id="cartPanel">
+<h3>Giỏ hàng</h3>
+<ul id="cartList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

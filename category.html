@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Danh mục</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="logo">Vintage</div>
+</header>
+
+<div class="container">
+
+<h2 id="title"></h2>
+
+<select onchange="filterColor(this.value)">
+<option value="all">Lọc màu</option>
+<option value="black">Đen</option>
+<option value="white">Trắng</option>
+<option value="brown">Nâu</option>
+</select>
+
+<div class="products" id="list"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
